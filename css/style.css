@@ -1,0 +1,304 @@
+body{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.page1{
+    height: 100vh;
+    width: 100%;
+    background-color: rgb(228, 212, 212);
+
+}
+.navbar{
+    height: 15%;
+    width: 100%;
+    display: flex;
+    justify-content: flex-end;
+}
+.list{
+    height: 100%;
+    width: 60%;
+    display: flex;
+}
+.list li{
+    list-style: none;
+    margin: 20px;
+    font-size: 23px;
+}
+.list button{
+    height: 55%;
+    width: 20%;
+    margin: 15px;
+    background-color: orangered;
+    border: none;
+    border-radius: 55px;
+    color: white;
+    margin-top: 1-px;
+}
+.list li:hover{
+    color: orangered;
+    text-decoration: underline;
+    cursor: pointer;
+
+}
+.container{
+    height: 85%;
+    width: 100%;
+    display: flex;
+}
+.left{
+    height: 100%;
+    width: 50%;
+}
+
+.left h1{
+    font-size: 70px;
+    font-weight: 900;
+    margin-left: 60px;
+}
+
+.left img{
+    margin-left: 30px;
+    height: 10%;
+}
+
+.left p{
+    font-size: 30px;
+    margin-left: 55px;
+}
+
+.left button{
+    height: 12%;
+    width: 40%;
+    background-color: orangered;
+    border: none;
+    border-radius: 40px;
+    color: white;
+    margin-left: 55px;
+    font-size: 20px;
+}
+
+.left h6{
+    font-size: 20px;
+    font-weight: 100;
+    margin-left: 50px;
+    
+}
+
+.right{
+    height: 100%;
+    width: 50%;
+}
+
+.right video{
+    height: 90%;
+    width: 90%;
+
+}
+.page2{
+    height: 100vh;
+    width: 100%;
+
+}
+.heading{
+    height: 10%;
+    width: 100%;
+}
+.heading h1{
+    font-size: 40px;
+    color: black;
+    margin-left: 50px;
+    margin-top: 40px;
+    text-decoration: underline rgb(225, 225, 180);
+    font-weight: 900;
+}
+.features-container{
+    height: 90%;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly;
+
+}
+.feature-card1{
+    width: 20%;
+    height: 100%;
+}
+.feature-card1 img{
+   width: 100%;
+    height: 60%;
+    object-fit: cover;
+    
+}
+.feature-card2{
+    width: 20%;
+    height: 100%;
+
+}
+.feature-card3{
+      width: 20%;
+    height: 100%;
+
+}
+.feature-card4{
+      width: 20%;
+    height: 100%;
+
+}
+.feature-card2 img{
+   width: 100%;
+    height: 60%;
+    object-fit: cover;
+}
+.feature-card3 img{
+   width: 100%;
+    height: 60%;
+    object-fit: cover;
+}.feature-card4 img{
+   width: 100%;
+    height: 60%;
+    object-fit: cover;
+}
+.page3{
+    height: 100%;
+    width: 100%;
+    display: flex;
+}
+.majorleft{
+    width:100% ;
+    height: 100%;
+}
+.majorleft img{
+    height: 98%;
+    width: 80%;
+    object-fit: cover;
+    margin-left: 40px;
+    border-radius: 10px;
+}
+.majorright{
+    height: 100%;
+    width: 100%;
+}
+.majorh1{
+    text-decoration: underline yellow 2px;
+    font-size: 22px;
+    font-weight: 800;
+    margin-top: 10px;
+}
+.major1 p{
+    font-size: 20px;
+}
+.major2 p{
+    font-size: 20px;
+}
+.major2 p{
+    font-size: 20px;
+}
+.major3 p{
+    font-size: 20px;
+
+}
+.major4 p{
+    font-size: 20px;
+}
+.page3 button{
+    height: 9%;
+    width: 35%;
+    border-radius: 40px;
+    background-color: orangered;
+    color: white;
+    font-size: 18px;
+}
+.button:hover{
+    cursor: pointer;
+}
+.page4{
+    height: 100%;
+    width: 100%;
+}
+.minor1{
+    width: 100%;
+    height: 30%;
+}
+.minor1 h1{
+    font-size: 50px;
+    font-weight: 900;
+    text-decoration: underline yellow 3px;
+}
+.minor1 p{
+    font-size: 19px;
+}
+.imagemain{
+    height: 60%;
+    width: 100%;
+    display: flex;
+    justify-content: space-evenly ;
+    object-fit: cover;
+}
+.minor1 button{
+    height: 20%;
+    width: 15%;
+    background-color: orangered;
+    color: white;
+    border-radius: 10px;
+    
+}
+.minor4{
+height: 40%;
+width: 100%;
+display: flex;
+justify-content: center;
+align-items: center;
+}
+.minor5{
+    height:80% ;
+    width: 80%;
+    background-image: url(/images/image\ copy\ 8.png);
+    background-size: cover;
+    background-repeat: no-repeat;
+
+}
+.page5{
+    width: 100%;
+    height: 100%;
+    justify-content: center;
+}
+.master1{
+    height: 60%;
+    width:100% ;
+  
+}
+.master1 h1{
+    font-weight: 800 ;
+    font-size: 400%;
+    color: brown;
+    
+
+
+}
+.master2{
+    height: 100%;
+    width: 100%;
+    justify-content: space-evenly;
+
+}
+.master3{
+    display: flex;
+    justify-content: space-evenly;
+    height: 100%;
+    width: 100%;
+
+}
+.master4{
+    background-color: aqua;
+    height: 70%;
+    width: 80%;
+}
+.master5{
+    background-color: antiquewhite;
+}
+.master6{
+    background-color: antiquewhite;
+}
+.master7{
+    background-color: bisque;
+}
